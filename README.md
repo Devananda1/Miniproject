@@ -93,7 +93,7 @@ Based on the analysed dataset:
 The repository may contain:
 
 - `Finance_Analysis_Devu.pbix` – Power BI dashboard file.
-- `Finance data analysis cleaned.xlsx` – Cleaned dataset (if included).
+- `Finance data analysis cleaned.xlsx` – Cleaned dataset .
 
 ## 🚀 How to Use
 
